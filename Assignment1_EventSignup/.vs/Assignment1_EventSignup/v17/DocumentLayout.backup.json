@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ravij\\.net\\Assignment1_EventSignup\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{020DE4F7-A36E-4524-8E48-B24540873898}|Assignment1_EventSignup\\Assignment1_EventSignup.csproj|c:\\users\\ravij\\.net\\assignment1_eventsignup\\assignment1_eventsignup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{020DE4F7-A36E-4524-8E48-B24540873898}|Assignment1_EventSignup\\Assignment1_EventSignup.csproj|solutionrelative:assignment1_eventsignup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ravij\\.net\\Assignment1_EventSignup\\Assignment1_EventSignup\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment1_EventSignup\\Program.cs",
+              "ToolTip": "C:\\Users\\ravij\\.net\\Assignment1_EventSignup\\Assignment1_EventSignup\\Program.cs",
+              "RelativeToolTip": "Assignment1_EventSignup\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:37:42.871Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
