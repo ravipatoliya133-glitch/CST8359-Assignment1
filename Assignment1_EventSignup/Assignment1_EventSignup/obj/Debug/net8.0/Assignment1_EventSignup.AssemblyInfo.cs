@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Assignment1_EventSignup")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a834e6202919281890508648621bb4e324941aba")]
 [assembly: System.Reflection.AssemblyProductAttribute("Assignment1_EventSignup")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Assignment1_EventSignup")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

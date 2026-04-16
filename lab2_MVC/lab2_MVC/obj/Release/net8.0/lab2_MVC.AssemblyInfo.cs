@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("lab2_MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a834e6202919281890508648621bb4e324941aba")]
 [assembly: System.Reflection.AssemblyProductAttribute("lab2_MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("lab2_MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

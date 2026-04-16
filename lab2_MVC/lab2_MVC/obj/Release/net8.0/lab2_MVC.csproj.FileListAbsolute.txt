@@ -31,3 +31,4 @@ C:\Users\ravij\.net\lab2_MVC\lab2_MVC\obj\Release\net8.0\refint\lab2_MVC.dll
 C:\Users\ravij\.net\lab2_MVC\lab2_MVC\obj\Release\net8.0\lab2_MVC.pdb
 C:\Users\ravij\.net\lab2_MVC\lab2_MVC\obj\Release\net8.0\lab2_MVC.genruntimeconfig.cache
 C:\Users\ravij\.net\lab2_MVC\lab2_MVC\obj\Release\net8.0\ref\lab2_MVC.dll
+C:\Users\ravij\.net\lab2_MVC\lab2_MVC\obj\Release\net8.0\lab2_MVC.sourcelink.json
